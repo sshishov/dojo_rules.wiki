@@ -1,0 +1,1 @@
+This is my first page on this WiKi, trying to make it some kind of informative: [![Build Status](https://secure.travis-ci.org/rails/arel.svg?branch=master)](http://travis-ci.org/rails/arel)
